@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <div id="a">
+        GFG
+        <div id = "ab">
+            Mern
+            <div id="abc" onclick="alert('Full stack clicked')">
+                Full stack
+            </div>
+
+        </div>
+    </div>
+    <script>
+        const A = document.getElementById('ab');
+        A.onclick=()=>{
+            alert("adfadfgaefva");
+        }
+        A.onclick=()=>{
+            alert("adfasndivneidasdvafbr")
+        }
+
+        A.addEventListener('click', ()=>{
+            alert('ab');
+        })
+        A.addEventListener('click', ()=>{
+            alert('abc');
+        })
+        A.addEventListener('click', ()=>{
+            alert('abcd');
+        })
+    </script>
+</body>
+</html>
